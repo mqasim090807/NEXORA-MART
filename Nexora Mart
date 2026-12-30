@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nexora Mart</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f7f6;--card:#fff;--ink:#10302e;--mute:#58716e;--teal:#0b6e69;--gold:#ffb627;--line:#d3e2df;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1f1e;--card:#16302e;--ink:#e8f4f2;--mute:#9bb8b4;--line:#284946;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d1f1e;--card:#16302e;--ink:#e8f4f2;--mute:#9bb8b4;--line:#284946;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'Bricolage Grotesque',system-ui,sans-serif}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--teal);color:#fff;display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:12px 4vw}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--teal);z-index:10}
+header b{font-size:1.5rem;font-weight:800;margin-right:auto}
+input,select,textarea,button{font:inherit;border-radius:8px;border:1px solid var(--line);padding:9px 12px;background:var(--card);color:var(--ink)}
+button{cursor:pointer;background:var(--gold);color:#1c1400;border:0;font-weight:800}
+button:focus-visible,input:focus-visible{outline:3px solid var(--gold)}
+#q{flex:1;min-width:180px;max-width:480px}
+main{padding:0 4vw 40px}
+.hero{background:var(--gold);color:#1c1400;margin:18px 0;padding:28px;border-radius:20px}
+.hero h1{margin:0;font-size:clamp(1.8rem,5vw,3.2rem);line-height:1.05;font-weight:800}
+nav{display:flex;gap:8px;overflow-x:auto;padding:4px 0 12px}
+nav button{background:var(--card);color:var(--ink);white-space:nowrap}
+nav button[aria-pressed="true"]{background:var(--teal);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(230px,45%),1fr));gap:14px;margin-top:12px}
+article{background:var(--card);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:6px}
+.pic{font-size:4rem;text-align:center;background:var(--bg);border-radius:10px;padding:14px}
+article h3{margin:0;font-size:1rem;font-weight:500}
+article strong{font-size:1.15rem;margin-top:auto}
+dialog{background:var(--card);color:var(--ink);border:0;border-radius:16px;width:min(440px,92vw);padding:20px}
+dialog::backdrop{background:#0008}
+.row{display:flex;gap:8px;align-items:center;border-bottom:1px solid var(--line);padding:8px 0}
+.row span{flex:1}
+form input,form textarea{width:100%;margin-bottom:8px}
+a{color:inherit}article a{text-decoration:none}
+body.detail main>:not(#detail){display:none}
+.top{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.big{font-size:9rem;display:grid;place-items:center;background:var(--card);border-radius:16px;min-height:280px}
+.big span{text-align:center}.big small{display:block;font-size:1rem}.big img{max-width:100%;max-height:460px}
+.thumbs{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line)}
+@media(min-width:900px){.top{grid-template-columns:1.3fr 1fr}.hero{padding:60px 48px}}
+footer{text-align:center;color:var(--mute);padding:20px}
+</style>
+</head>
+<body>
+<header>
+  <b>🛍️ Nexora Mart</b>
